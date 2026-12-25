@@ -2,8 +2,8 @@
 setlocal
 title ScreenScribe - Serve Qwen3.5-9b (port 8005)
 
-set "MODEL_PATH=D:\Models\lmstudio-community\Qwen3.5-9B-GGUF\Qwen3.5-9B-Q4_K_M.gguf"
-set "MMPROJ_PATH=D:\Models\lmstudio-community\Qwen3.5-9B-GGUF\mmproj-Qwen3.5-9B-BF16.gguf"
+set "MODEL_PATH=YOUR_PATH"
+set "MMPROJ_PATH=YOUR_PATH"
 set "MODEL_ID=Qwen3.5-9b"
 set "HOST=127.0.0.1"
 set "PORT=8005"
